@@ -118,6 +118,7 @@ class PhoneScreen extends StatelessWidget {
           height: 20,
         ),
         Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Obx(
               () => Transform.scale(
@@ -132,10 +133,10 @@ class PhoneScreen extends StatelessWidget {
             SizedBox(
               width: 10,
             ),
-            TextWidget.poppinsRegularText(
+            Expanded(child: TextWidget.poppinsRegularText(
                 fontSize: 14,
                 color: black4A48,
-                text: "Get important updates on whatsApp")
+                text: "Get important updates on whatsApp"))
           ],
         )
       ],
