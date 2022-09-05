@@ -113,4 +113,86 @@ class Images{
   static String call = 'assets/images/call.svg';
   static String userIcon = 'assets/images/userIcon.svg';
   static String mapTrifold = 'assets/images/mapTrifold.svg';
+
+  ///payment screen
+  static String paymentIcon = 'assets/images/paymentIcon.png';
+
+  ///track detail screen images
+  static String trackDetailImage = 'assets/images/trackDetailImage.png';
+
+  ///bottom sheet images
+  static String eyeglassBottomSheetImage1 = 'assets/images/eyeglassBottomSheetImage1.png';
+  static String eyeglassBottomSheetImage2 = 'assets/images/eyeglassBottomSheetImage2.png';
+  static String eyeglassBottomSheetImage3 = 'assets/images/eyeglassBottomSheetImage3.png';
+
+
+  ///eyeglass screen image
+  static String eyeGlassBannerImage = 'assets/images/eyeGlassBannerImage.png';
+  static String exploreByShapeImage1 = 'assets/images/exploreByShapeImage1.png';
+  static String exploreByShapeImage2 = 'assets/images/exploreByShapeImage2.png';
+  static String exploreByShapeImage3 = 'assets/images/exploreByShapeImage3.png';
+  static String exploreByShapeImage4 = 'assets/images/exploreByShapeImage4.png';
+  static String exploreByShapeImage5 = 'assets/images/exploreByShapeImage5.png';
+  static String exploreByShapeImage6 = 'assets/images/exploreByShapeImage6.png';
+  static String exploreByShapeImage7 = 'assets/images/exploreByShapeImage7.png';
+  static String exploreByShapeImage8 = 'assets/images/exploreByShapeImage8.png';
+  static String exploreByShapeImage9 = 'assets/images/exploreByShapeImage9.png';
+  static String exploreByShapeImage10 = 'assets/images/exploreByShapeImage10.png';
+  static String shopByBrandImage = 'assets/images/shopByBrandImage.png';
+  static String shopByBrandImage1 = 'assets/images/shopByBrandImage1.png';
+  static String shopByBrandImage2 = 'assets/images/shopByBrandImage2.png';
+  static String shopByBrandImage3 = 'assets/images/shopByBrandImage3.png';
+  static String shopByBrandImage4 = 'assets/images/shopByBrandImage4.png';
+  static String shopByBrandImage5 = 'assets/images/shopByBrandImage5.png';
+  static String shopByBrandImage6 = 'assets/images/shopByBrandImage6.png';
+  static String shopByBrandImage7 = 'assets/images/shopByBrandImage7.png';
+  static String shopByBrandImage8 = 'assets/images/shopByBrandImage8.png';
+  static String shopByBrandImage9 = 'assets/images/shopByBrandImage9.png';
+  static String lenskartAirImage = 'assets/images/lenskartAirImage.png';
+
+  ///contact lens bottom sheet image
+  static String contactLensImage1 = 'assets/images/contactLensImage1.png';
+  static String contactLensImage2 = 'assets/images/contactLensImage2.png';
+  static String contactLensImage3 = 'assets/images/contactLensImage3.png';
+  static String contactLensBanner = 'assets/images/contactLensBanner.png';
+
+  ///contact lens screen images
+  static String contactLensBannerImage2 = 'assets/images/contactLensBannerImage2.png';
+  static String lensSolutionImage1 = 'assets/images/lensSolutionImage1.png';
+  static String lensSolutionImage2 = 'assets/images/lensSolutionImage2.png';
+
+  ///delivery time images
+  static String deliveryTimeStoreImage1 = 'assets/images/deliveryTimeStoreImage1.png';
+  static String deliveryTimeStoreImage2 = 'assets/images/deliveryTimeStoreImage2.png';
+  static String lookingForEyesImage1 = 'assets/images/lookingForEyesImage1.png';
+  static String lookingForEyesImage2 = 'assets/images/lookingForEyesImage2.png';
+
+
+  ///Drawer Images
+  static String myOrder = 'assets/images/myOrder.svg';
+  static String bell = 'assets/images/bell.svg';
+  static String crown = 'assets/images/crown.svg';
+  static String star = 'assets/images/star.svg';
+  static String faq = 'assets/images/faq.svg';
+  static String contactUs = 'assets/images/contactUs.svg';
+
+  ///notification screen Images
+  static String notificationBannerImage1 = 'assets/images/notificationBannerImage1.png';
+  static String notificationBannerImage2 = 'assets/images/notificationBannerImage2.png';
+
+
+  ///eyeshade membership images
+  static String eyeShadeMembershipImage = 'assets/images/eyeShadeMembershipImage.png';
+  static String lenskartGoldMembershipImage = 'assets/images/lenskartGoldMembershipImage.png';
+
+
+  ///faq screen images
+  static String faqBannerImage = 'assets/images/faqBannerImage.png';
+
+  ///ContactUs screen image
+  static String contactUsImage = 'assets/images/contactUsImage.svg';
+
+
+
+
 }

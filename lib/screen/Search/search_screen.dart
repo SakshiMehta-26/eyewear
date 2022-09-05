@@ -8,22 +8,33 @@ import 'package:lenskart/screen/Search/SearchView/new_arrival_view.dart';
 import 'package:lenskart/screen/Search/SearchView/recent_view.dart';
 import 'package:lenskart/screen/Search/SearchView/shop_our_collection_view.dart';
 import 'package:lenskart/screen/Search/SearchView/top_search_view.dart';
+import 'package:lenskart/widgets/commom_widgets.dart';
 import 'package:lenskart/widgets/common_appbar.dart';
 import 'package:lenskart/widgets/common_button.dart';
 import 'package:lenskart/widgets/common_text_widget.dart';
 
 class SearchScreen extends StatelessWidget {
   final SearchController searchController = Get.put(SearchController());
+  final GlobalKey<ScaffoldState> scaffoldKey = GlobalKey();
+
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      key: scaffoldKey,
       backgroundColor: white,
+      drawer: commonDrawer(
+          onTap:(){
+            Navigator.pop(context);
+          }
+      ),
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           ///AppBar
-          CommonAppBar.commonHomeAppbar(),
+          CommonAppBar.commonHomeAppbar(onTap: (){
+            scaffoldKey.currentState!.openDrawer();
+          }),
           SizedBox(
             height: 10,
           ),

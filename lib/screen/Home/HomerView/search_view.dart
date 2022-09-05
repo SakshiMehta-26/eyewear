@@ -97,9 +97,7 @@ class SearchView extends StatelessWidget {
                   itemBuilder: (context, index) => Padding(
                     padding: const EdgeInsets.only(right: 15.0),
                     child: InkWell(
-                      onTap: (){
-
-                      },
+                      onTap: homeController.dataList[index]["onTap"],
                       child: Container(
                         height: 120,
                         width: 120,

@@ -38,7 +38,7 @@ class CategoryView extends StatelessWidget {
               indicatorWeight: 2,
             ),
           ),
-          CommonGridWidget(list: homeController.categoryList,)
+          CommonHomeGrid(list: homeController.categoryList,)
         ],
       ),
     );

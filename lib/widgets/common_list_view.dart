@@ -108,3 +108,52 @@ class CommonListView extends StatelessWidget {
     );
   }
 }
+
+class CommonShopByBrandListView extends StatelessWidget {
+  final dynamic list;
+
+
+  CommonShopByBrandListView({this.list});
+
+  @override
+  Widget build(BuildContext context) {
+    return  ListView.builder(
+      itemCount: list.length,
+      shrinkWrap: true,
+      physics: NeverScrollableScrollPhysics(),
+      padding: EdgeInsets.symmetric(horizontal: 12.5),
+      itemBuilder: (context, index) => Padding(
+        padding: const EdgeInsets.only(bottom: 15.0),
+        child: Container(
+          height: 113,
+          width: Get.width,
+          decoration: BoxDecoration(
+              color: list[index]["color"],
+              borderRadius: BorderRadius.circular(10),
+              boxShadow: [
+                BoxShadow(
+                    color: black1010.withOpacity(0.08),
+                    blurRadius: 16
+                )
+              ]
+          ),
+          child: Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              SizedBox(
+                width: 10,
+              ),
+              TextWidget.poppinsMediumText(
+                  color: white,
+                  fontSize: 20,
+                  text: list[index]["text"]
+              ),
+              Image.asset(list[index]["image"])
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+

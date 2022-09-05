@@ -27,13 +27,11 @@ class SelectAddressScreen extends StatelessWidget {
                     SizedBox(
                       height: 15,
                     ),
-
                     ///Add new address view
                     addNewAddressView(),
                     SizedBox(
                       height: 15,
                     ),
-
                     ///address view
                     addressView()
                   ],

@@ -60,7 +60,8 @@ class ProductGridView extends StatelessWidget {
                             decoration: BoxDecoration(
                                 color: Colors.white,
                                 shape: BoxShape.circle,
-                                border: Border.all(color: black4A48,width: 0.75)
+                                border: Border.all(color: black4A48,width: 0.75),
+
                             ),
                             alignment: Alignment.center,
                             child: SvgPicture.asset(list[index]["list"][index2]),

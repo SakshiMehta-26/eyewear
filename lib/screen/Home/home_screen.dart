@@ -12,21 +12,31 @@ import 'package:lenskart/screen/Home/HomerView/recommenendations_view.dart';
 import 'package:lenskart/screen/Home/HomerView/satifaction_view.dart';
 import 'package:lenskart/screen/Home/HomerView/search_view.dart';
 import 'package:lenskart/screen/Home/HomerView/shop_our_collection_view.dart';
+import 'package:lenskart/widgets/commom_widgets.dart';
 import 'package:lenskart/widgets/common_appbar.dart';
 import 'package:lenskart/widgets/common_button.dart';
 
 
 class HomeScreen extends StatelessWidget {
   final HomeController homeController = Get.put(HomeController());
+  final GlobalKey<ScaffoldState> _key = GlobalKey();
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      key: _key,
+      drawer: commonDrawer(
+        onTap:(){
+          Navigator.pop(context);
+        }
+      ),
       backgroundColor: white,
       body: Column(
         children: [
           ///AppBar
-          CommonAppBar.commonHomeAppbar(),
+          CommonAppBar.commonHomeAppbar(onTap: (){
+            _key.currentState!.openDrawer();
+          }),
           SizedBox(
             height: 10,
           ),
