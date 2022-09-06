@@ -191,6 +191,10 @@ class Images{
 
   ///ContactUs screen image
   static String contactUsImage = 'assets/images/contactUsImage.svg';
+  static String speakerHigh = 'assets/images/speakerHigh.svg';
+  static String contactUsPersonImage1 = 'assets/images/contactUsPersonImage1.svg';
+  static String contactUsPersonImage2 = 'assets/images/contactUsPersonImage2.svg';
+  static String contactUsConversationImage = 'assets/images/contactUsConversationImage.svg';
 
 
 
