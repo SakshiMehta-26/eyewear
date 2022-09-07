@@ -3,6 +3,7 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:get/get.dart';
 import 'package:lenskart/constants/colors.dart';
 import 'package:lenskart/screen/Product/product_detail_screen.dart';
+import 'package:lenskart/screen/Product/product_listview_screen.dart';
 import 'package:lenskart/widgets/common_button.dart';
 import 'package:lenskart/widgets/common_text_widget.dart';
 
@@ -124,32 +125,37 @@ class CommonShopByBrandListView extends StatelessWidget {
       padding: EdgeInsets.symmetric(horizontal: 12.5),
       itemBuilder: (context, index) => Padding(
         padding: const EdgeInsets.only(bottom: 15.0),
-        child: Container(
-          height: 113,
-          width: Get.width,
-          decoration: BoxDecoration(
-              color: list[index]["color"],
-              borderRadius: BorderRadius.circular(10),
-              boxShadow: [
-                BoxShadow(
-                    color: black1010.withOpacity(0.08),
-                    blurRadius: 16
-                )
-              ]
-          ),
-          child: Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [
-              SizedBox(
-                width: 10,
-              ),
-              TextWidget.poppinsMediumText(
-                  color: white,
-                  fontSize: 20,
-                  text: list[index]["text"]
-              ),
-              Image.asset(list[index]["image"])
-            ],
+        child: InkWell(
+          onTap: (){
+            Get.to(ProductListViewScreen());
+          },
+          child: Container(
+            height: 113,
+            width: Get.width,
+            decoration: BoxDecoration(
+                color: list[index]["color"],
+                borderRadius: BorderRadius.circular(10),
+                boxShadow: [
+                  BoxShadow(
+                      color: black1010.withOpacity(0.08),
+                      blurRadius: 16
+                  )
+                ]
+            ),
+            child: Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                SizedBox(
+                  width: 10,
+                ),
+                TextWidget.poppinsMediumText(
+                    color: white,
+                    fontSize: 20,
+                    text: list[index]["text"]
+                ),
+                Image.asset(list[index]["image"])
+              ],
+            ),
           ),
         ),
       ),

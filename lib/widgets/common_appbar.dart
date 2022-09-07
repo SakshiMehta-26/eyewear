@@ -3,6 +3,7 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:get/get.dart';
 import 'package:lenskart/constants/colors.dart';
 import 'package:lenskart/constants/images.dart';
+import 'package:lenskart/screen/Profile/profile_screen.dart';
 import 'package:lenskart/widgets/common_text_widget.dart';
 
 class CommonAppBar {
@@ -27,7 +28,9 @@ class CommonAppBar {
             Padding(
               padding: const EdgeInsets.all(8.0),
               child: InkWell(
-                onTap: () {},
+                onTap: () {
+                  Get.to(ProfileScreen());
+                },
                 child: Image.asset(Images.homeProfileImage),
               ),
             )

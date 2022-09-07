@@ -39,21 +39,63 @@ class ConversationScreen extends StatelessWidget {
                       SizedBox(
                         width: 15,
                       ),
-                      Container(
-                        height: 250,
-                        width: 200,
-                        padding: EdgeInsets.all(10),
-                        decoration: BoxDecoration(
-                          color: whiteF1F3,
-                          borderRadius: BorderRadius.circular(8)
-                        ),
-                        child: Column(
-                          children: [
-
-                          ],
-                        ),
+                      Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Container(
+                            height: 250,
+                            width: 200,
+                            padding: EdgeInsets.all(10),
+                            decoration: BoxDecoration(
+                              color: whiteF1F3,
+                              borderRadius: BorderRadius.circular(8)
+                            ),
+                            child: Column(
+                              children: [
+                                TextWidget.poppinsRegularText(
+                                  color: black4A48,
+                                  fontSize: 12,
+                                  text: "Hello! Welcome to Lenskart, India’s largest online eyewear company. I'm Sara, your virtual assistant 😎 How can I help you today?"
+                                ),
+                                SizedBox(
+                                  height: 10,
+                                ),
+                                commonContainer(text: "Buy Eyewear"),
+                                SizedBox(
+                                  height: 5,
+                                ),
+                                commonContainer(text: "Locate Nearby Store"),
+                                SizedBox(
+                                  height: 5,
+                                ),
+                                commonContainer(text: "Query about my order"),
+                              ],
+                            ),
+                          ),
+                          SizedBox(
+                            height: 5,
+                          ),
+                          TextWidget.poppinsMediumText(
+                            text: "3:58 PM",
+                            fontSize: 12,
+                            color: greyA2A7
+                          )
+                        ],
                       )
                     ],
+                  ),
+                ),
+                Spacer(),
+                Container(
+                  height: 75,
+                  width: Get.width,
+                  color: whiteF1F3,
+                  padding: EdgeInsets.only(left: 25),
+                  alignment: Alignment.centerLeft,
+                  child: TextWidget.poppinsMediumText(
+                    color: greyA3A3,
+                    fontSize: 14,
+                    text: "You cannot type right now"
                   ),
                 )
               ],
@@ -109,6 +151,23 @@ class ConversationScreen extends StatelessWidget {
           ],
         ),
         centerTitle: true,
+      ),
+    );
+  }
+
+  Widget commonContainer({text}){
+    return Container(
+      height: 40,
+      width: Get.width,
+      decoration: BoxDecoration(
+          color: white,
+          borderRadius: BorderRadius.circular(8)
+      ),
+      alignment: Alignment.center,
+      child: TextWidget.poppinsMediumText(
+          color: black4A48,
+          text: text,
+          fontSize: 12
       ),
     );
   }

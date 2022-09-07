@@ -4,6 +4,7 @@ import 'package:lenskart/constants/colors.dart';
 import 'package:lenskart/constants/images.dart';
 import 'package:lenskart/screen/EyeGlasses/contactlens_screen.dart';
 import 'package:lenskart/screen/EyeGlasses/eyeglasses_screen.dart';
+import 'package:lenskart/screen/Product/product_listview_screen.dart';
 import 'package:lenskart/widgets/commom_widgets.dart';
 import 'package:lenskart/widgets/common_button.dart';
 import 'package:lenskart/widgets/common_text_widget.dart';
@@ -138,43 +139,47 @@ class CommonEyeGlassesGrid extends StatelessWidget {
         physics: NeverScrollableScrollPhysics(),
         children: List.generate(
             list.length,
-                (index) => Container(
-              height: 150,
+                (index) => InkWell(
+                  onTap: (){
+                    Get.to(ProductListViewScreen());
+                  },
+                  child: Container(
               decoration: BoxDecoration(
-                  color: white,
-                  borderRadius: BorderRadius.circular(8),
-                  boxShadow: [
-                    BoxShadow(
-                        color: black.withOpacity(0.08),
-                        blurRadius: 16
-                    )
-                  ]
+                    color: white,
+                    borderRadius: BorderRadius.circular(8),
+                    boxShadow: [
+                      BoxShadow(
+                          color: black.withOpacity(0.08),
+                          blurRadius: 16
+                      )
+                    ]
               ),
               child: Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 15.0,vertical: 25),
-                child: Column(
-                  children: [
-                    Image.asset(list[index]['image'],height: 42,width: 120,),
-                    SizedBox(
-                      height: 20,
-                    ),
-                    TextWidget.poppinsMediumText(
-                        color: black4A48,
-                        fontSize: 20,
-                        text: list[index]['text']
-                    ),
-                    SizedBox(
-                      height: 5,
-                    ),
-                    TextWidget.poppinsSemiBoldText(
-                        text: list[index]['subText'],
-                        fontSize: 12,
-                        color: appThemeColor
-                    )
-                  ],
-                ),
+                  padding: const EdgeInsets.symmetric(horizontal: 15.0,vertical: 25),
+                  child: Column(
+                    children: [
+                      Image.asset(list[index]['image'],height: 42,width: 120,),
+                      SizedBox(
+                        height: 20,
+                      ),
+                      TextWidget.poppinsMediumText(
+                          color: black4A48,
+                          fontSize: 20,
+                          text: list[index]['text']
+                      ),
+                      SizedBox(
+                        height: 5,
+                      ),
+                      TextWidget.poppinsSemiBoldText(
+                          text: list[index]['subText'],
+                          fontSize: 12,
+                          color: appThemeColor
+                      )
+                    ],
+                  ),
               ),
-            )).toList(),
+            ),
+                )).toList(),
       ),
     );
   }

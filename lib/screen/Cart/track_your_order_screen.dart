@@ -4,6 +4,7 @@ import 'package:get/get.dart';
 import 'package:lenskart/constants/colors.dart';
 import 'package:lenskart/constants/images.dart';
 import 'package:lenskart/controller/cart_controller.dart';
+import 'package:lenskart/screen/Home/home_screen.dart';
 import 'package:lenskart/widgets/commom_widgets.dart';
 import 'package:lenskart/widgets/common_appbar.dart';
 import 'package:lenskart/widgets/common_button.dart';
@@ -424,7 +425,9 @@ class TrackOrderScreen extends StatelessWidget {
             height: 40,
           ),
           CommonButton(
-            onTap: (){},
+            onTap: (){
+              Get.to(HomeScreen());
+            },
             text: "Back To Home",
           ),
           SizedBox(

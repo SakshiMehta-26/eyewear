@@ -3,7 +3,9 @@ import 'package:get/get.dart';
 import 'package:lenskart/constants/colors.dart';
 import 'package:lenskart/constants/images.dart';
 import 'package:lenskart/controller/eyeglass_controller.dart';
+import 'package:lenskart/screen/Camera/tap_to_capture_screen.dart';
 import 'package:lenskart/screen/Home/HomerView/nearby_store_view.dart';
+import 'package:lenskart/screen/Product/product_listview_screen.dart';
 import 'package:lenskart/widgets/common_appbar.dart';
 import 'package:lenskart/widgets/common_button.dart';
 import 'package:lenskart/widgets/common_grid.dart';
@@ -51,10 +53,15 @@ class EyeglassesScreen extends StatelessWidget {
   Widget topView() {
     return Column(
       children: [
-        Image.asset(
-          Images.eyeGlassBannerImage,
-          height: 220,
-          width: Get.width,
+        InkWell(
+          onTap: (){
+            Get.to(ProductListViewScreen());
+          },
+          child: Image.asset(
+            Images.eyeGlassBannerImage,
+            height: 220,
+            width: Get.width,
+          ),
         ),
         LayoutBuilder(
           builder: (context, constraints) => GridView.count(
@@ -66,23 +73,28 @@ class EyeglassesScreen extends StatelessWidget {
             physics: NeverScrollableScrollPhysics(),
             children: List.generate(
                 eyeGlassController.personList.length,
-                (index) => Column(
-                      children: [
-                        Image.asset(
-                          eyeGlassController.personList[index]["image"],
-                          height: 100,
-                          width: 100,
-                        ),
-                        SizedBox(
-                          height: 10,
-                        ),
-                        TextWidget.poppinsMediumText(
-                            text: eyeGlassController.personList[index]["text"],
-                            fontSize: 9,
-                            color: black4A48,
-                            textAlign: TextAlign.center)
-                      ],
-                    )).toList(),
+                (index) => InkWell(
+                  onTap: (){
+                    Get.to(ProductListViewScreen());
+                  },
+                  child: Column(
+                        children: [
+                          Image.asset(
+                            eyeGlassController.personList[index]["image"],
+                            height: 100,
+                            width: 100,
+                          ),
+                          SizedBox(
+                            height: 10,
+                          ),
+                          TextWidget.poppinsMediumText(
+                              text: eyeGlassController.personList[index]["text"],
+                              fontSize: 9,
+                              color: black4A48,
+                              textAlign: TextAlign.center)
+                        ],
+                      ),
+                )).toList(),
           ),
         )
       ],
@@ -110,10 +122,15 @@ class EyeglassesScreen extends StatelessWidget {
         SizedBox(
           height: 25,
         ),
-        Image.asset(
-          Images.homeBanner2,
-          height: 161,
-          width: Get.width,
+        InkWell(
+          onTap: (){
+            Get.to(TapToCaptureScreen());
+          },
+          child: Image.asset(
+            Images.homeBanner2,
+            height: 161,
+            width: Get.width,
+          ),
         ),
         CommonEyeGlassesGrid(
           list: eyeGlassController.exploreByShapeList2,

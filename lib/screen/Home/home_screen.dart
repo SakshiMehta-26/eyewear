@@ -5,6 +5,7 @@ import 'package:get/get.dart';
 import 'package:lenskart/constants/colors.dart';
 import 'package:lenskart/constants/images.dart';
 import 'package:lenskart/controller/home_controller.dart';
+import 'package:lenskart/screen/Camera/tap_to_capture_screen.dart';
 import 'package:lenskart/screen/Home/HomerView/category_view.dart';
 import 'package:lenskart/screen/Home/HomerView/nearby_store_view.dart';
 import 'package:lenskart/screen/Home/HomerView/popular_category_view.dart';
@@ -12,6 +13,7 @@ import 'package:lenskart/screen/Home/HomerView/recommenendations_view.dart';
 import 'package:lenskart/screen/Home/HomerView/satifaction_view.dart';
 import 'package:lenskart/screen/Home/HomerView/search_view.dart';
 import 'package:lenskart/screen/Home/HomerView/shop_our_collection_view.dart';
+import 'package:lenskart/screen/Product/product_listview_screen.dart';
 import 'package:lenskart/widgets/commom_widgets.dart';
 import 'package:lenskart/widgets/common_appbar.dart';
 import 'package:lenskart/widgets/common_button.dart';
@@ -89,34 +91,54 @@ class HomeScreen extends StatelessWidget {
   }
 
   Widget saleBannerView() {
-    return Image.asset(
-      Images.saleBanner,
-      height: 420,
-      width: Get.width,
+    return InkWell(
+      onTap: (){
+        Get.to(ProductListViewScreen());
+      },
+      child: Image.asset(
+        Images.saleBanner,
+        height: 420,
+        width: Get.width,
+      ),
     );
   }
 
   Widget bannerView() {
-    return Image.asset(
-      Images.homeBanner2,
-      height: 161,
-      width: Get.width,
+    return InkWell(
+      onTap: (){
+        Get.to(TapToCaptureScreen());
+      },
+      child: Image.asset(
+        Images.homeBanner2,
+        height: 161,
+        width: Get.width,
+      ),
     );
   }
 
   Widget banner2View() {
-    return Image.asset(
-      Images.webBanner,
-      height: 101,
-      width: Get.width,
+    return InkWell(
+      onTap: (){
+        Get.to(ProductListViewScreen());
+      },
+      child: Image.asset(
+        Images.webBanner,
+        height: 101,
+        width: Get.width,
+      ),
     );
   }
 
   Widget banner3View() {
-    return Image.asset(
-      Images.homeBanner3,
-      height: 101,
-      width: Get.width,
+    return InkWell(
+      onTap: (){
+        Get.to(ProductListViewScreen());
+      },
+      child: Image.asset(
+        Images.homeBanner3,
+        height: 101,
+        width: Get.width,
+      ),
     );
   }
 }

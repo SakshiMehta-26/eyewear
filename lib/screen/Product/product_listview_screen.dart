@@ -13,7 +13,7 @@ import 'package:lenskart/widgets/common_text_widget.dart';
 
 class ProductListViewScreen extends StatelessWidget {
   final ProductController productController = Get.put(ProductController());
-  final SearchController searchController = Get.find();
+  final SearchController searchController = Get.put(SearchController());
 
   @override
   Widget build(BuildContext context) {

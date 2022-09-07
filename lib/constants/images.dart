@@ -196,7 +196,23 @@ class Images{
   static String contactUsPersonImage2 = 'assets/images/contactUsPersonImage2.svg';
   static String contactUsConversationImage = 'assets/images/contactUsConversationImage.svg';
 
+  ///profile screen image
+  static String profileScreenImage = 'assets/images/profileScreenImage.png';
+  static String editProfileIcon = 'assets/images/editProfileIcon.svg';
+  static String locationIcon = 'assets/images/locationIcon.svg';
+  static String wishlistIcon = 'assets/images/wishlistIcon.svg';
+  static String wallet = 'assets/images/wallet.svg';
+  static String aboutUsIcon = 'assets/images/aboutUsIcon.svg';
+  static String signOut = 'assets/images/signOut.svg';
+  static String deleteIcon = 'assets/images/deleteIcon.svg';
 
+  ///tap to capture images
+  static String tapToCaptureBgImage = 'assets/images/tapToCaptureBgImage.png';
+  static String cameraBgImage = 'assets/images/cameraBgImage.png';
+
+  ///manage notification images
+  static String smsIcon = 'assets/images/smsIcon.svg';
+  static String mailIcon = 'assets/images/mailIcon.svg';
 
 
 }

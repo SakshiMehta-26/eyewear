@@ -4,6 +4,7 @@ import 'package:get/get.dart';
 import 'package:lenskart/constants/colors.dart';
 import 'package:lenskart/constants/images.dart';
 import 'package:lenskart/controller/cart_controller.dart';
+import 'package:lenskart/screen/Cart/apply_coupon_screen.dart';
 import 'package:lenskart/screen/Cart/select_address_screen.dart';
 import 'package:lenskart/widgets/commom_widgets.dart';
 import 'package:lenskart/widgets/common_appbar.dart';
@@ -187,33 +188,38 @@ class CartScreen extends StatelessWidget {
   }
 
   Widget couponView() {
-    return Container(
-      decoration: BoxDecoration(color: white, boxShadow: [
-        BoxShadow(color: black1010.withOpacity(0.08), blurRadius: 16)
-      ]),
-      padding: EdgeInsets.symmetric(horizontal: 25, vertical: 17),
-      child: Row(
-        children: [
-          SvgPicture.asset(Images.offerIcon),
-          SizedBox(
-            width: 15,
-          ),
-          Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              TextWidget.poppinsSemiBoldText(
-                  color: black4A48, fontSize: 12, text: "Apply Coupon"),
-              TextWidget.poppinsRegularText(
-                  color: greyA2A7, text: "Check Available Offers", fontSize: 12)
-            ],
-          ),
-          Spacer(),
-          Icon(
-            Icons.arrow_forward_ios,
-            color: appThemeColor,
-            size: 15,
-          )
-        ],
+    return InkWell(
+      onTap: (){
+        Get.to(ApplyCouponScreen());
+      },
+      child: Container(
+        decoration: BoxDecoration(color: white, boxShadow: [
+          BoxShadow(color: black1010.withOpacity(0.08), blurRadius: 16)
+        ]),
+        padding: EdgeInsets.symmetric(horizontal: 25, vertical: 17),
+        child: Row(
+          children: [
+            SvgPicture.asset(Images.offerIcon),
+            SizedBox(
+              width: 15,
+            ),
+            Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                TextWidget.poppinsSemiBoldText(
+                    color: black4A48, fontSize: 12, text: "Apply Coupon"),
+                TextWidget.poppinsRegularText(
+                    color: greyA2A7, text: "Check Available Offers", fontSize: 12)
+              ],
+            ),
+            Spacer(),
+            Icon(
+              Icons.arrow_forward_ios,
+              color: appThemeColor,
+              size: 15,
+            )
+          ],
+        ),
       ),
     );
   }

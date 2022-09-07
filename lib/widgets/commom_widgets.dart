@@ -355,6 +355,177 @@ final List<Map> drawerList = [
   }},
 ];
 
+
+Widget commonAboutUsScreenColumn({text, text2}){
+  return Column(
+    crossAxisAlignment: CrossAxisAlignment.start,
+    children: [
+      TextWidget.poppinsMediumText(
+        color: black4A48,
+        text: text,
+        fontSize: 16
+      ),
+      TextWidget.poppinsRegularText(
+          color: greyA2A7,
+          text: text2,
+          fontSize: 14
+      ),
+    ],
+  );
+}
+
+Widget commonSavePowerRow({text, number}){
+  return  Row(
+    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+    children: [
+      TextWidget.poppinsMediumText(
+          color: black4A48,
+          text: text,
+          fontSize: 12
+      ),
+      Container(
+        height: 35,
+        width: 80,
+        decoration: BoxDecoration(
+            color: white,
+            borderRadius: BorderRadius.circular(8),
+            boxShadow: [
+              BoxShadow(
+                  color: black.withOpacity(0.10),
+                  blurRadius: 16
+              )
+            ]
+        ),
+        padding: EdgeInsets.symmetric(horizontal: 10),
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            TextWidget.poppinsMediumText(
+                color: greyA2A7,
+                fontSize: 12,
+                text: number
+            ),
+            Icon(Icons.keyboard_arrow_down_outlined,color: black4A48,)
+          ],
+        ),
+      ),
+      Container(
+        height: 35,
+        width: 80,
+        decoration: BoxDecoration(
+            color: white,
+            borderRadius: BorderRadius.circular(8),
+            boxShadow: [
+              BoxShadow(
+                  color: black.withOpacity(0.10),
+                  blurRadius: 16
+              )
+            ]
+        ),
+        padding: EdgeInsets.symmetric(horizontal: 10),
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            TextWidget.poppinsMediumText(
+                color: greyA2A7,
+                fontSize: 12,
+                text: "-2.25"
+            ),
+            Icon(Icons.keyboard_arrow_down_outlined,color: black4A48,)
+          ],
+        ),
+      ),
+      Container(
+        height: 35,
+        width: 80,
+        padding: EdgeInsets.only(left: 10),
+        alignment: Alignment.centerLeft,
+        child: TextWidget.poppinsMediumText(
+            text: "10",
+            fontSize: 12,
+            color: greyA2A7
+        ),
+        decoration: BoxDecoration(
+            color: white,
+            borderRadius: BorderRadius.circular(8),
+            boxShadow: [
+              BoxShadow(
+                  color: black.withOpacity(0.10),
+                  blurRadius: 16
+              )
+            ]
+        ),
+      )
+    ],
+  );
+}
+
+Widget commonSavePowerRow2({text, number}){
+  return  Row(
+    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+    children: [
+      TextWidget.poppinsMediumText(
+          color: black4A48,
+          text: text,
+          fontSize: 12
+      ),
+      Container(
+        height: 35,
+        width: 80,
+        decoration: BoxDecoration(
+            color: white,
+            borderRadius: BorderRadius.circular(8),
+            boxShadow: [
+              BoxShadow(
+                  color: black.withOpacity(0.10),
+                  blurRadius: 16
+              )
+            ]
+        ),
+        padding: EdgeInsets.symmetric(horizontal: 10),
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            TextWidget.poppinsMediumText(
+                color: greyA2A7,
+                fontSize: 12,
+                text: number
+            ),
+            Icon(Icons.keyboard_arrow_down_outlined,color: black4A48,)
+          ],
+        ),
+      ),
+      Container(
+        height: 35,
+        width: 80,
+        decoration: BoxDecoration(
+            color: white,
+            borderRadius: BorderRadius.circular(8),
+            boxShadow: [
+              BoxShadow(
+                  color: black.withOpacity(0.10),
+                  blurRadius: 16
+              )
+            ]
+        ),
+        padding: EdgeInsets.symmetric(horizontal: 10),
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            TextWidget.poppinsMediumText(
+                color: greyA2A7,
+                fontSize: 12,
+                text: "-2.25"
+            ),
+            Icon(Icons.keyboard_arrow_down_outlined,color: black4A48,)
+          ],
+        ),
+      ),
+      Container()
+    ],
+  );
+}
+
 Widget commonDrawer({onTap}) {
   return Drawer(
     backgroundColor: white,

@@ -2,7 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:lenskart/constants/colors.dart';
 import 'package:lenskart/constants/images.dart';
+import 'package:lenskart/screen/Camera/tap_to_capture_screen.dart';
+import 'package:lenskart/screen/EyeGlasses/eyeglasses_screen.dart';
 import 'package:lenskart/screen/Home/HomerView/delivery_time_screen.dart';
+import 'package:lenskart/screen/Product/product_listview_screen.dart';
+import 'package:lenskart/screen/SavedPower/saved_power_screen.dart';
 
 List recommendedImageList1 = [Images.yellowSvg,Images.blueSvg,Images.pinkSvg];
 List recommendedImageList2 = [Images.list2Image1,Images.list2Image2,Images.list2Image3];
@@ -18,10 +22,18 @@ List recommendedImageList10 = [Images.list10Image1,Images.list10Image2];
 class HomeController extends GetxController with GetSingleTickerProviderStateMixin{
 
   List<Map> dataList = [
-    {"image":Images.face,"text":"Frame Size","onTap":(){}},
-    {"image":Images.threeDIcon,"text":"3D Try on","onTap":(){}},
-    {"image":Images.presentation,"text":"My Prescription","onTap":(){}},
-    {"image":Images.computerGlasses,"text":"Computer Glasses","onTap":(){}},
+    {"image":Images.face,"text":"Frame Size","onTap":(){
+      Get.to(TapToCaptureScreen());
+    }},
+    {"image":Images.threeDIcon,"text":"3D Try on","onTap":(){
+      Get.to(TapToCaptureScreen());
+    }},
+    {"image":Images.presentation,"text":"My Prescription","onTap":(){
+      Get.to(SavedPowerScreen());
+    }},
+    {"image":Images.computerGlasses,"text":"Computer Glasses","onTap":(){
+      Get.to(ProductListViewScreen());
+    }},
     {"image":Images.deliveryTime,"text":"Delivery Time","onTap":(){Get.to(DeliveryScreen());}},
     {"image":Images.ourStore,"text":"Our Stores","onTap":(){}},
   ];

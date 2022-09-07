@@ -23,3 +23,4 @@ const Color whiteD9D9 = Color(0xffD9D9D9);
 const Color greyC3C3 = Color(0xffC3C3C3);
 const Color pinkE012 = Color(0xffE0123D);
 const Color whiteF1F3 = Color(0xffF1F3F4);
+const Color greyA3A3 = Color(0xffA3A3A3);

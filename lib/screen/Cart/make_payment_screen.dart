@@ -393,7 +393,7 @@ class MakePaymentScreen extends StatelessWidget {
                 ),
                 MaterialButton(
                   onPressed: () {
-
+                     Get.back();
                   },
                   height: 40,
                   minWidth: 80,

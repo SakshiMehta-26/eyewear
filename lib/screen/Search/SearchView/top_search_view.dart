@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:lenskart/constants/colors.dart';
 import 'package:lenskart/controller/search_controller.dart';
+import 'package:lenskart/screen/Product/product_listview_screen.dart';
 import 'package:lenskart/widgets/common_text_widget.dart';
 
 class TopSearchView extends StatelessWidget {
@@ -30,10 +31,15 @@ class TopSearchView extends StatelessWidget {
                   searchController.topSearchList.length,
                   (index) => Column(
                         children: [
-                          Image.asset(
-                            searchController.topSearchList[index]["image"],
-                            height: 100,
-                            width: 100,
+                          InkWell(
+                            onTap: (){
+                              Get.to(ProductListViewScreen());
+                            },
+                            child: Image.asset(
+                              searchController.topSearchList[index]["image"],
+                              height: 100,
+                              width: 100,
+                            ),
                           ),
                           SizedBox(
                             height: 10,

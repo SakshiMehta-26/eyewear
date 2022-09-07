@@ -3,6 +3,7 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:get/get.dart';
 import 'package:lenskart/constants/colors.dart';
 import 'package:lenskart/constants/images.dart';
+import 'package:lenskart/screen/Camera/tap_to_capture_screen.dart';
 import 'package:lenskart/screen/Home/home_screen.dart';
 import 'package:lenskart/widgets/common_button.dart';
 import 'package:lenskart/widgets/common_text_widget.dart';
@@ -97,7 +98,7 @@ class TimeToPoseScreen extends StatelessWidget {
                     CommonButton(
                       text: "Let’s Get Started",
                       onTap: (){
-                        Get.to(HomeScreen());
+                        Get.to(TapToCaptureScreen());
                       },
                     ),
                     SizedBox(

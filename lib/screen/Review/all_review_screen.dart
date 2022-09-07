@@ -4,6 +4,7 @@ import 'package:lenskart/constants/colors.dart';
 import 'package:lenskart/controller/product_controller.dart';
 import 'package:lenskart/screen/Review/write_review_screen.dart';
 import 'package:lenskart/widgets/common_appbar.dart';
+import 'package:lenskart/widgets/common_button.dart';
 import 'package:lenskart/widgets/common_text_widget.dart';
 import 'package:percent_indicator/linear_percent_indicator.dart';
 
@@ -18,14 +19,17 @@ class AllReviewScreen extends StatelessWidget {
         children: [
           CommonAppBar.commonAppBar(text: "All Reviews"),
           Expanded(
-            child: SingleChildScrollView(
-              child: Column(
-                children: [
-                  SizedBox(
-                    height: 30,
-                  ),
-                  ratingReviewView()
-                ],
+            child: ScrollConfiguration(
+              behavior: MyBehavior(),
+              child: SingleChildScrollView(
+                child: Column(
+                  children: [
+                    SizedBox(
+                      height: 30,
+                    ),
+                    ratingReviewView()
+                  ],
+                ),
               ),
             ),
           )

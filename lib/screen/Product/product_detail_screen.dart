@@ -6,7 +6,9 @@ import 'package:get/get.dart';
 import 'package:lenskart/constants/colors.dart';
 import 'package:lenskart/constants/images.dart';
 import 'package:lenskart/controller/product_controller.dart';
+import 'package:lenskart/screen/Cart/select_address_screen.dart';
 import 'package:lenskart/screen/Home/HomerView/nearby_store_view.dart';
+import 'package:lenskart/screen/Product/product_listview_screen.dart';
 import 'package:lenskart/screen/Product/select_prescription_type_screen.dart';
 import 'package:lenskart/screen/Product/specification_screen.dart';
 import 'package:lenskart/screen/Review/all_review_screen.dart';
@@ -293,24 +295,29 @@ class ProductDetailScreen extends StatelessWidget {
               Positioned(
                 right: 0,
                 top: 60,
-                child: Row(
-                  children: [
-                    Container(
-                      height: 30,
-                      width: 40,
-                      decoration: BoxDecoration(
-                          color: appThemeColor,
-                          borderRadius: BorderRadius.circular(5)),
-                      alignment: Alignment.center,
-                      child: TextWidget.poppinsSemiBoldText(
-                          color: white, fontSize: 14, text: "4.7"),
-                    ),
-                    SizedBox(
-                      width: 5,
-                    ),
-                    TextWidget.poppinsRegularText(
-                        text: "(83)", fontSize: 14, color: black4A48)
-                  ],
+                child: InkWell(
+                  onTap: (){
+                    Get.to(AllReviewScreen());
+                  },
+                  child: Row(
+                    children: [
+                      Container(
+                        height: 30,
+                        width: 40,
+                        decoration: BoxDecoration(
+                            color: appThemeColor,
+                            borderRadius: BorderRadius.circular(5)),
+                        alignment: Alignment.center,
+                        child: TextWidget.poppinsSemiBoldText(
+                            color: white, fontSize: 14, text: "4.7"),
+                      ),
+                      SizedBox(
+                        width: 5,
+                      ),
+                      TextWidget.poppinsRegularText(
+                          text: "(83)", fontSize: 14, color: black4A48)
+                    ],
+                  ),
                 ),
               )
             ],
@@ -339,34 +346,39 @@ class ProductDetailScreen extends StatelessWidget {
           SizedBox(
             height: 18,
           ),
-          Container(
-            height: 50,
-            width: Get.width,
-            decoration: BoxDecoration(
-                color: white,
-                borderRadius: BorderRadius.circular(10),
-                boxShadow: [
-                  BoxShadow(color: black1010.withOpacity(0.10), blurRadius: 16)
-                ]),
-            child: Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 15.0),
-              child: Row(
-                children: [
-                  Icon(
-                    Icons.location_on_outlined,
-                    color: black4A48,
-                  ),
-                  SizedBox(
-                    width: 15,
-                  ),
-                  TextWidget.poppinsRegularText(
-                      text: "6R5M+PG6, Patel Nagar,\nSurat - 395008",
+          InkWell(
+            onTap: (){
+              Get.to(SelectAddressScreen());
+            },
+            child: Container(
+              height: 50,
+              width: Get.width,
+              decoration: BoxDecoration(
+                  color: white,
+                  borderRadius: BorderRadius.circular(10),
+                  boxShadow: [
+                    BoxShadow(color: black1010.withOpacity(0.10), blurRadius: 16)
+                  ]),
+              child: Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 15.0),
+                child: Row(
+                  children: [
+                    Icon(
+                      Icons.location_on_outlined,
                       color: black4A48,
-                      fontSize: 12),
-                  Spacer(),
-                  TextWidget.poppinsRegularText(
-                      color: appThemeColor, text: "CHANGE", fontSize: 14)
-                ],
+                    ),
+                    SizedBox(
+                      width: 15,
+                    ),
+                    TextWidget.poppinsRegularText(
+                        text: "6R5M+PG6, Patel Nagar,\nSurat - 395008",
+                        color: black4A48,
+                        fontSize: 12),
+                    Spacer(),
+                    TextWidget.poppinsRegularText(
+                        color: appThemeColor, text: "CHANGE", fontSize: 14)
+                  ],
+                ),
               ),
             ),
           ),
@@ -398,8 +410,13 @@ class ProductDetailScreen extends StatelessWidget {
             children: [
               TextWidget.poppinsSemiBoldText(
                   text: "Color Options", fontSize: 16, color: black4A48),
-              TextWidget.poppinsRegularText(
-                  color: appThemeColor, fontSize: 14, text: "View All")
+              InkWell(
+                onTap: (){
+                  Get.to(ProductListViewScreen());
+                },
+                child: TextWidget.poppinsRegularText(
+                    color: appThemeColor, fontSize: 14, text: "View All"),
+              )
             ],
           ),
         ),
@@ -714,8 +731,13 @@ class ProductDetailScreen extends StatelessWidget {
             children: [
               TextWidget.poppinsSemiBoldText(
                   text: "Recently Viewed", fontSize: 16, color: black4A48),
-              TextWidget.poppinsRegularText(
-                  color: appThemeColor, fontSize: 14, text: "View All")
+              InkWell(
+                onTap: (){
+                  Get.to(ProductListViewScreen());
+                },
+                child: TextWidget.poppinsRegularText(
+                    color: appThemeColor, fontSize: 14, text: "View All"),
+              )
             ],
           ),
         ),
@@ -739,8 +761,13 @@ class ProductDetailScreen extends StatelessWidget {
             children: [
               TextWidget.poppinsSemiBoldText(
                   text: "View Similar", fontSize: 16, color: black4A48),
-              TextWidget.poppinsRegularText(
-                  color: appThemeColor, fontSize: 14, text: "View All")
+              InkWell(
+                onTap: (){
+                  Get.to(ProductListViewScreen());
+                },
+                child: TextWidget.poppinsRegularText(
+                    color: appThemeColor, fontSize: 14, text: "View All"),
+              )
             ],
           ),
         ),

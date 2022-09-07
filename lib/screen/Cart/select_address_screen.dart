@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:lenskart/constants/colors.dart';
 import 'package:lenskart/screen/Cart/add_address_screen.dart';
+import 'package:lenskart/screen/Cart/make_payment_screen.dart';
 import 'package:lenskart/widgets/commom_widgets.dart';
 import 'package:lenskart/widgets/common_appbar.dart';
 import 'package:lenskart/widgets/common_text_widget.dart';
@@ -15,7 +16,6 @@ class SelectAddressScreen extends StatelessWidget {
       resizeToAvoidBottomInset: false,
       backgroundColor: white,
       body: Stack(
-        alignment: Alignment.bottomCenter,
         children: [
           Column(
             children: [
@@ -39,7 +39,12 @@ class SelectAddressScreen extends StatelessWidget {
               )
             ],
           ),
-          bottomView(text: "Continue", onTap: () {})
+          Align(
+            alignment: Alignment.bottomCenter,
+            child: bottomView(text: "Continue", onTap: () {
+              Get.to(MakePaymentScreen());
+            }),
+          )
         ],
       ),
     );
@@ -130,7 +135,9 @@ class SelectAddressScreen extends StatelessWidget {
                   children: [
                     Expanded(
                       child: MaterialButton(
-                        onPressed: () {},
+                        onPressed: () {
+                          Get.to(AddAddressScreen());
+                        },
                         height: 40,
                         shape: RoundedRectangleBorder(
                             borderRadius: BorderRadius.circular(10),
