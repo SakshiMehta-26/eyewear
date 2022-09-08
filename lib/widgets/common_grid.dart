@@ -130,7 +130,7 @@ class CommonEyeGlassesGrid extends StatelessWidget {
     return  LayoutBuilder(
       builder: (context, constraints) => GridView.count(
         childAspectRatio:
-        MediaQuery.of(context).size.aspectRatio * 3 / 1.9,
+        MediaQuery.of(context).size.aspectRatio * 3 / 1.7,
         shrinkWrap: true,
         crossAxisCount: 2,
         crossAxisSpacing: 20,
@@ -157,6 +157,7 @@ class CommonEyeGlassesGrid extends StatelessWidget {
               child: Padding(
                   padding: const EdgeInsets.symmetric(horizontal: 15.0,vertical: 25),
                   child: Column(
+                    mainAxisAlignment: MainAxisAlignment.center,
                     children: [
                       Image.asset(list[index]['image'],height: 42,width: 120,),
                       SizedBox(

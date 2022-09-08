@@ -61,11 +61,28 @@ class EyeglassesScreen extends StatelessWidget {
             Images.eyeGlassBannerImage,
             height: 220,
             width: Get.width,
+            fit: BoxFit.cover,
           ),
         ),
-        LayoutBuilder(
+        Padding(
+          padding: const EdgeInsets.only(left: 25.0,right: 25,top: 13,bottom: 25),
+          child: Row(
+            children: [
+              commonColumn(image:Images.topSearchPersonImage4,text: "Premium Eyeglasses" ),
+              SizedBox(
+                width: 13,
+              ),
+              commonColumn(image:Images.topSearchPersonImage5,text: "New Arrivals" ),
+              SizedBox(
+                width: 13,
+              ),
+              commonColumn(image:Images.topSearchPersonImage6,text: "Bestsellers" ),
+            ],
+          ),
+        )
+        /*LayoutBuilder(
           builder: (context, constraints) => GridView.count(
-            childAspectRatio: MediaQuery.of(context).size.aspectRatio * 3 / 2.4,
+            childAspectRatio: MediaQuery.of(context).size.aspectRatio * 3 / 2.2,
             shrinkWrap: true,
             crossAxisCount: 3,
             crossAxisSpacing: 12.5,
@@ -96,7 +113,7 @@ class EyeglassesScreen extends StatelessWidget {
                       ),
                 )).toList(),
           ),
-        )
+        )*/
       ],
     );
   }
@@ -130,6 +147,7 @@ class EyeglassesScreen extends StatelessWidget {
             Images.homeBanner2,
             height: 161,
             width: Get.width,
+            fit: BoxFit.cover,
           ),
         ),
         CommonEyeGlassesGrid(
@@ -165,6 +183,33 @@ class EyeglassesScreen extends StatelessWidget {
         ),
         CommonShopByBrandListView(list: eyeGlassController.shopByBrandList2,),
       ],
+    );
+  }
+
+  Widget commonColumn({image, text}){
+    return Expanded(
+      child: InkWell(
+        onTap: (){
+          Get.to(ProductListViewScreen());
+        },
+        child: Column(
+          children: [
+            Image.asset(
+              image,
+              // height: 100,
+              // width: 100,
+            ),
+            SizedBox(
+              height: 10,
+            ),
+            TextWidget.poppinsMediumText(
+                text: text,
+                fontSize: 9,
+                color: black4A48,
+                textAlign: TextAlign.center)
+          ],
+        ),
+      ),
     );
   }
 }

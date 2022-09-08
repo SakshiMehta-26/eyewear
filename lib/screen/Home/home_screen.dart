@@ -99,6 +99,7 @@ class HomeScreen extends StatelessWidget {
         Images.saleBanner,
         height: 420,
         width: Get.width,
+        fit: BoxFit.cover,
       ),
     );
   }
@@ -112,6 +113,7 @@ class HomeScreen extends StatelessWidget {
         Images.homeBanner2,
         height: 161,
         width: Get.width,
+        fit: BoxFit.cover,
       ),
     );
   }
@@ -125,6 +127,7 @@ class HomeScreen extends StatelessWidget {
         Images.webBanner,
         height: 101,
         width: Get.width,
+        fit: BoxFit.cover,
       ),
     );
   }
@@ -138,6 +141,7 @@ class HomeScreen extends StatelessWidget {
         Images.homeBanner3,
         height: 101,
         width: Get.width,
+        fit: BoxFit.cover,
       ),
     );
   }

@@ -145,6 +145,7 @@ class BuyMemberShipScreen extends StatelessWidget {
       Images.productDetailBanner,
       width: Get.width,
       height: 40,
+      fit: BoxFit.cover,
     );
   }
 

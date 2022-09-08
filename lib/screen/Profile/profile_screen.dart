@@ -8,13 +8,19 @@ import 'package:lenskart/screen/MyWallet/my_wallet_screen.dart';
 import 'package:lenskart/screen/Notification/manage_notification_screen.dart';
 import 'package:lenskart/screen/SavedPower/saved_power_screen.dart';
 import 'package:lenskart/screen/WishList/my_wishlist_screen.dart';
+import 'package:lenskart/screen/order/myorder_screen.dart';
 import 'package:lenskart/widgets/common_button.dart';
 import 'package:lenskart/widgets/common_text_widget.dart';
+import 'package:lenskart/screen/Cart/select_address_screen.dart';
 
 class ProfileScreen extends StatelessWidget {
   final List<Map> profileList = [
-    {"image": Images.myOrder, "text": "My Orders","onTap":(){}},
-    {"image": Images.locationIcon, "text": "My Address","onTap":(){}},
+    {"image": Images.myOrder, "text": "My Orders","onTap":(){
+      Get.to(MyOrderScreen());
+    }},
+    {"image": Images.locationIcon, "text": "My Address","onTap":(){
+      Get.to(SelectAddressScreen());
+    }},
     {"image": Images.wishlistIcon, "text": "My Wishlist","onTap":(){
       Get.to(WishListScreen());
     }},

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:lenskart/constants/colors.dart';
 import 'package:lenskart/controller/save_power_controller.dart';
+import 'package:lenskart/screen/Home/home_screen.dart';
 import 'package:lenskart/widgets/commom_widgets.dart';
 import 'package:lenskart/widgets/common_appbar.dart';
 import 'package:lenskart/widgets/common_button.dart';
@@ -195,7 +196,9 @@ class SavedPowerScreen extends StatelessWidget {
                 Padding(
                   padding: const EdgeInsets.only(left: 25.0,right: 25.0,bottom: 65),
                   child: CommonButton(
-                    onTap: (){},
+                    onTap: (){
+                      Get.offAll(HomeScreen());
+                    },
                     text: "SAVE",
                   ),
                 )

@@ -54,6 +54,7 @@ class ContactLensScreen extends StatelessWidget {
         Images.contactLensBanner,
       height: 212,
       width: Get.width,
+      fit: BoxFit.cover,
     );
   }
 
@@ -156,6 +157,7 @@ class ContactLensScreen extends StatelessWidget {
       Images.contactLensBannerImage2,
       height: 187,
       width: Get.width,
+      fit: BoxFit.cover,
     );
   }
 

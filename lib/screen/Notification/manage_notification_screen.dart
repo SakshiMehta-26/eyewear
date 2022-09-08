@@ -4,6 +4,8 @@ import 'package:flutter_svg/svg.dart';
 import 'package:get/get.dart';
 import 'package:lenskart/constants/colors.dart';
 import 'package:lenskart/constants/images.dart';
+import 'package:lenskart/screen/Home/home_screen.dart';
+import 'package:lenskart/screen/Profile/profile_screen.dart';
 import 'package:lenskart/widgets/common_appbar.dart';
 import 'package:lenskart/widgets/common_button.dart';
 import 'package:lenskart/widgets/common_text_widget.dart';
@@ -83,7 +85,9 @@ class _ManageNotificationScreenState extends State<ManageNotificationScreen> {
                 Padding(
                   padding: const EdgeInsets.symmetric(horizontal: 25.0),
                   child: CommonButton(
-                    onTap: (){},
+                    onTap: (){
+                      Get.back();
+                    },
                     text: "SAVE",
                   ),
                 ),

@@ -118,6 +118,7 @@ class ProductGridView extends StatelessWidget {
       Images.webBanner,
       height: 101,
       width: Get.width,
+      fit: BoxFit.cover,
     );
   }
 
@@ -126,6 +127,7 @@ class ProductGridView extends StatelessWidget {
       Images.homeBanner3,
       height: 101,
       width: Get.width,
+      fit: BoxFit.cover,
     );
   }
 }

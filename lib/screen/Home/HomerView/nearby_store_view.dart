@@ -50,10 +50,17 @@ class NearByStoreView extends StatelessWidget {
                 fontSize: 14,
                 text:
                 "Shop No 53, Hrirambapa Nagar, Varachha Main Road, Near HP Petrol Pump"),
+            SizedBox(
+              height: 15,
+            ),
             Image.asset(
               Images.lenskartShopImage,
               height: 221,
               width: Get.width,
+              fit: BoxFit.fill,
+            ),
+            SizedBox(
+              height: 15,
             ),
             CommonButton(
               onTap: () {},

@@ -5,6 +5,7 @@ import 'package:lenskart/constants/colors.dart';
 import 'package:lenskart/constants/images.dart';
 import 'package:lenskart/controller/product_controller.dart';
 import 'package:lenskart/controller/search_controller.dart';
+import 'package:lenskart/screen/Camera/tap_to_capture_screen.dart';
 import 'package:lenskart/screen/Filter/filter_screen.dart';
 import 'package:lenskart/screen/Product/ProductView/product_grid_view.dart';
 import 'package:lenskart/screen/Product/ProductView/product_listview.dart';
@@ -232,10 +233,16 @@ class ProductListViewScreen extends StatelessWidget {
   }
 
   Widget bannerView() {
-    return Image.asset(
-      Images.homeBanner2,
-      height: 161,
-      width: Get.width,
+    return InkWell(
+      onTap: (){
+        Get.to(TapToCaptureScreen());
+      },
+      child: Image.asset(
+        Images.homeBanner2,
+        height: 161,
+        width: Get.width,
+        fit: BoxFit.cover,
+      ),
     );
   }
 

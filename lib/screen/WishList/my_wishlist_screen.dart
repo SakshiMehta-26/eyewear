@@ -76,7 +76,9 @@ class WishListScreen extends StatelessWidget {
             Expanded(
               child: CommonButton(
                 text: "Clear List",
-                onTap: () {},
+                onTap: () {
+                  Get.back();
+                },
               ),
             )
           ],

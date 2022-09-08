@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:lenskart/constants/colors.dart';
+import 'package:lenskart/screen/Home/home_screen.dart';
 import 'package:lenskart/widgets/common_appbar.dart';
 import 'package:lenskart/widgets/common_button.dart';
 import 'package:lenskart/widgets/common_text_widget.dart';
@@ -102,7 +103,9 @@ class MyWalletScreen extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 12.0),
               child: CommonButton(
-                onTap: () {},
+                onTap: () {
+                  Get.offAll(HomeScreen());
+                },
                 text: "Continue Shopping",
               ),
             ),

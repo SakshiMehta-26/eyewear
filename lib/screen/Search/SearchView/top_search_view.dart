@@ -20,7 +20,7 @@ class TopSearchView extends StatelessWidget {
           LayoutBuilder(
             builder: (context, constraints) => GridView.count(
               childAspectRatio:
-                  MediaQuery.of(context).size.aspectRatio * 3 / 2.4,
+                  MediaQuery.of(context).size.aspectRatio * 3 / 1.7,
               shrinkWrap: true,
               crossAxisCount: 3,
               crossAxisSpacing: 12.5,
@@ -32,7 +32,7 @@ class TopSearchView extends StatelessWidget {
                   (index) => Column(
                         children: [
                           InkWell(
-                            onTap: (){
+                            onTap: () {
                               Get.to(ProductListViewScreen());
                             },
                             child: Image.asset(
@@ -45,11 +45,11 @@ class TopSearchView extends StatelessWidget {
                             height: 10,
                           ),
                           TextWidget.poppinsMediumText(
-                              text: searchController.topSearchList[index]
-                                  ["text"],
-                              fontSize: 9,
-                              color: black4A48,
-                              textAlign: TextAlign.center)
+                            text: searchController.topSearchList[index]["text"],
+                            fontSize: 9,
+                            color: black4A48,
+                            textAlign: TextAlign.center,
+                          )
                         ],
                       )).toList(),
             ),
