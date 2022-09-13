@@ -296,7 +296,7 @@ class ProductDetailScreen extends StatelessWidget {
                 right: 0,
                 top: 60,
                 child: InkWell(
-                  onTap: (){
+                  onTap: () {
                     Get.to(AllReviewScreen());
                   },
                   child: Row(
@@ -348,7 +348,7 @@ class ProductDetailScreen extends StatelessWidget {
             height: 18,
           ),
           InkWell(
-            onTap: (){
+            onTap: () {
               Get.to(SelectAddressScreen());
             },
             child: Container(
@@ -358,7 +358,8 @@ class ProductDetailScreen extends StatelessWidget {
                   color: white,
                   borderRadius: BorderRadius.circular(10),
                   boxShadow: [
-                    BoxShadow(color: black1010.withOpacity(0.10), blurRadius: 16)
+                    BoxShadow(
+                        color: black1010.withOpacity(0.10), blurRadius: 16)
                   ]),
               child: Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 15.0),
@@ -412,7 +413,7 @@ class ProductDetailScreen extends StatelessWidget {
               TextWidget.poppinsSemiBoldText(
                   text: "Color Options", fontSize: 16, color: black4A48),
               InkWell(
-                onTap: (){
+                onTap: () {
                   Get.to(ProductListViewScreen());
                 },
                 child: TextWidget.poppinsRegularText(
@@ -532,14 +533,16 @@ class ProductDetailScreen extends StatelessWidget {
         BoxShadow(color: black.withOpacity(0.08), blurRadius: 16)
       ]),
       child: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 25.0,vertical: 30),
+        padding: const EdgeInsets.symmetric(horizontal: 25.0, vertical: 30),
         child: Column(
           children: [
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
                 TextWidget.poppinsSemiBoldText(
-                    color: black4A48, text: "Reviews and Ratings", fontSize: 16),
+                    color: black4A48,
+                    text: "Reviews and Ratings",
+                    fontSize: 16),
                 MaterialButton(
                   onPressed: () {
                     Get.to(WriteReviewScreen());
@@ -561,7 +564,9 @@ class ProductDetailScreen extends StatelessWidget {
                   child: Column(
                     children: [
                       TextWidget.poppinsRegularText(
-                          fontSize: 12, color: black4A48, text: "Average Rating"),
+                          fontSize: 12,
+                          color: black4A48,
+                          text: "Average Rating"),
                       Padding(
                         padding: const EdgeInsets.symmetric(vertical: 7.0),
                         child: Container(
@@ -576,7 +581,9 @@ class ProductDetailScreen extends StatelessWidget {
                         ),
                       ),
                       TextWidget.poppinsRegularText(
-                          fontSize: 12, color: greyA2A7, text: "Total 84 Ratings"),
+                          fontSize: 12,
+                          color: greyA2A7,
+                          text: "Total 84 Ratings"),
                     ],
                   ),
                 ),
@@ -595,29 +602,33 @@ class ProductDetailScreen extends StatelessWidget {
                       mainAxisAlignment: MainAxisAlignment.end,
                       children: [
                         TextWidget.poppinsRegularText(
-                          color: black4A48,
-                          text: productController.ratingList[index]["star"],
-                          fontSize: 12
+                            color: black4A48,
+                            text: productController.ratingList[index]["star"],
+                            fontSize: 12
                         ),
                         SizedBox(
                           width: 5,
                         ),
-                        Icon(Icons.star,color: black4A48,size: 8,),
+                        Icon(
+                          Icons.star,
+                          color: black4A48,
+                          size: 8,
+                        ),
                         // SizedBox(
                         //   width: 10,
                         // ),
                         LinearPercentIndicator(
-                          width: 92.0,
+                          width: index==0?90:92.0,
                           lineHeight: 5.0,
-                          percent: productController.ratingList[index]["percent"],
+                          percent: productController.ratingList[index]
+                              ["percent"],
                           progressColor: appThemeColor,
                           barRadius: Radius.circular(10),
                         ),
                         TextWidget.poppinsRegularText(
                             color: black4A48,
                             text: productController.ratingList[index]["value"],
-                            fontSize: 12
-                        ),
+                            fontSize: 12),
                       ],
                     ),
                   ),
@@ -644,11 +655,13 @@ class ProductDetailScreen extends StatelessWidget {
                           children: [
                             TextWidget.poppinsMediumText(
                                 color: black4A48,
-                                text: productController.reviewList[index]["name"],
+                                text: productController.reviewList[index]
+                                    ["name"],
                                 fontSize: 12),
                             TextWidget.poppinsMediumText(
                                 color: greyA2A7,
-                                text: productController.reviewList[index]["date"],
+                                text: productController.reviewList[index]
+                                    ["date"],
                                 fontSize: 12),
                           ],
                         ),
@@ -680,13 +693,18 @@ class ProductDetailScreen extends StatelessWidget {
                             text: productController.reviewList[index]
                                 ["description"],
                             color: greyA2A7),
-                        index==3? Align(
-                          alignment: Alignment.centerRight,
-                          child: Padding(padding: EdgeInsets.only(top: 15),child: TextWidget.poppinsRegularText(
-                              fontSize: 14,
-                              text: "Read More",
-                              color: appThemeColor),),
-                        ):SizedBox()
+                        index == 3
+                            ? Align(
+                                alignment: Alignment.centerRight,
+                                child: Padding(
+                                  padding: EdgeInsets.only(top: 15),
+                                  child: TextWidget.poppinsRegularText(
+                                      fontSize: 14,
+                                      text: "Read More",
+                                      color: appThemeColor),
+                                ),
+                              )
+                            : SizedBox()
                       ],
                     ),
                     SizedBox(
@@ -704,15 +722,16 @@ class ProductDetailScreen extends StatelessWidget {
               height: 10,
             ),
             InkWell(
-              onTap: (){
+              onTap: () {
                 Get.to(AllReviewScreen());
               },
-              child:  Center(
+              child: Center(
                 child: TextWidget.poppinsMediumText(
-                    text: "SHOW MORE DETAILS", color: appThemeColor, fontSize: 14),
+                    text: "SHOW MORE DETAILS",
+                    color: appThemeColor,
+                    fontSize: 14),
               ),
             )
-
           ],
         ),
       ),
@@ -733,7 +752,7 @@ class ProductDetailScreen extends StatelessWidget {
               TextWidget.poppinsSemiBoldText(
                   text: "Recently Viewed", fontSize: 16, color: black4A48),
               InkWell(
-                onTap: (){
+                onTap: () {
                   Get.to(ProductListViewScreen());
                 },
                 child: TextWidget.poppinsRegularText(
@@ -763,7 +782,7 @@ class ProductDetailScreen extends StatelessWidget {
               TextWidget.poppinsSemiBoldText(
                   text: "View Similar", fontSize: 16, color: black4A48),
               InkWell(
-                onTap: (){
+                onTap: () {
                   Get.to(ProductListViewScreen());
                 },
                 child: TextWidget.poppinsRegularText(
@@ -795,9 +814,11 @@ class ProductDetailScreen extends StatelessWidget {
       alignment: Alignment.center,
       child: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 25.0),
-        child: CommonButton(text: "Select Lenses", onTap: () {
-          Get.to(SelectPrescriptionScreen());
-        }),
+        child: CommonButton(
+            text: "Select Lenses",
+            onTap: () {
+              Get.to(SelectPrescriptionScreen());
+            }),
       ),
     );
   }

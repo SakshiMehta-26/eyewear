@@ -759,7 +759,7 @@ bottomSheet2() {
                 behavior: MyBehavior(),
                 child: ListView.builder(
                   padding: EdgeInsets.symmetric(horizontal: 12),
-                  itemCount: bottomSheetList.length,
+                  itemCount: bottomSheetList2.length,
                   shrinkWrap: true,
                   itemBuilder: (context, index) => Padding(
                     padding: const EdgeInsets.only(bottom: 15.0),
@@ -798,8 +798,8 @@ bottomSheet2() {
                                       fontSize: 10),
                                   TextWidget.poppinsSemiBoldText(
                                       color: appThemeColor,
-                                      text: bottomSheetList[index]["subText"],
-                                      fontSize: 10)
+                                      text: bottomSheetList2[index]["subText"],
+                                      fontSize: 16)
                                 ],
                               ),
                             )

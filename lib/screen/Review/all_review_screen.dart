@@ -74,7 +74,9 @@ class AllReviewScreen extends StatelessWidget {
                   child: Column(
                     children: [
                       TextWidget.poppinsRegularText(
-                          fontSize: 12, color: black4A48, text: "Average Rating"),
+                          fontSize: 12,
+                          color: black4A48,
+                          text: "Average Rating"),
                       Padding(
                         padding: const EdgeInsets.symmetric(vertical: 7.0),
                         child: Container(
@@ -89,7 +91,9 @@ class AllReviewScreen extends StatelessWidget {
                         ),
                       ),
                       TextWidget.poppinsRegularText(
-                          fontSize: 12, color: greyA2A7, text: "Total 84 Ratings"),
+                          fontSize: 12,
+                          color: greyA2A7,
+                          text: "Total 84 Ratings"),
                     ],
                   ),
                 ),
@@ -115,22 +119,26 @@ class AllReviewScreen extends StatelessWidget {
                         SizedBox(
                           width: 5,
                         ),
-                        Icon(Icons.star,color: black4A48,size: 8,),
+                        Icon(
+                          Icons.star,
+                          color: black4A48,
+                          size: 8,
+                        ),
                         // SizedBox(
                         //   width: 10,
                         // ),
                         LinearPercentIndicator(
-                          width: 92.0,
+                          width: index==0?90:92.0,
                           lineHeight: 5.0,
-                          percent: productController.ratingList[index]["percent"],
+                          percent: productController.ratingList[index]
+                          ["percent"],
                           progressColor: appThemeColor,
                           barRadius: Radius.circular(10),
                         ),
                         TextWidget.poppinsRegularText(
                             color: black4A48,
                             text: productController.ratingList[index]["value"],
-                            fontSize: 12
-                        ),
+                            fontSize: 12),
                       ],
                     ),
                   ),

@@ -314,7 +314,9 @@ class BuyMemberShipScreen extends StatelessWidget {
                   child: Column(
                     children: [
                       TextWidget.poppinsRegularText(
-                          fontSize: 12, color: black4A48, text: "Average Rating"),
+                          fontSize: 12,
+                          color: black4A48,
+                          text: "Average Rating"),
                       Padding(
                         padding: const EdgeInsets.symmetric(vertical: 7.0),
                         child: Container(
@@ -329,7 +331,9 @@ class BuyMemberShipScreen extends StatelessWidget {
                         ),
                       ),
                       TextWidget.poppinsRegularText(
-                          fontSize: 12, color: greyA2A7, text: "Total 84 Ratings"),
+                          fontSize: 12,
+                          color: greyA2A7,
+                          text: "Total 84 Ratings"),
                     ],
                   ),
                 ),
@@ -347,9 +351,6 @@ class BuyMemberShipScreen extends StatelessWidget {
                     itemBuilder: (context, index) => Row(
                       mainAxisAlignment: MainAxisAlignment.end,
                       children: [
-                        SizedBox(
-                          width: 20,
-                        ),
                         TextWidget.poppinsRegularText(
                             color: black4A48,
                             text: productController.ratingList[index]["star"],
@@ -358,27 +359,26 @@ class BuyMemberShipScreen extends StatelessWidget {
                         SizedBox(
                           width: 5,
                         ),
-                        Icon(Icons.star,color: black4A48,size: 8,),
-                        SizedBox(
-                          width: 10,
+                        Icon(
+                          Icons.star,
+                          color: black4A48,
+                          size: 8,
                         ),
-                        Expanded(
-                          child: LinearPercentIndicator(
-                            lineHeight: 5.0,
-                            padding: EdgeInsets.zero,
-                            percent: productController.ratingList[index]["percent"],
-                            progressColor: appThemeColor,
-                            barRadius: Radius.circular(10),
-                          ),
-                        ),
-                        SizedBox(
-                          width: 10,
+                        // SizedBox(
+                        //   width: 10,
+                        // ),
+                        LinearPercentIndicator(
+                          width: index==0?90:92.0,
+                          lineHeight: 5.0,
+                          percent: productController.ratingList[index]
+                          ["percent"],
+                          progressColor: appThemeColor,
+                          barRadius: Radius.circular(10),
                         ),
                         TextWidget.poppinsRegularText(
                             color: black4A48,
                             text: productController.ratingList[index]["value"],
-                            fontSize: 12
-                        ),
+                            fontSize: 12),
                       ],
                     ),
                   ),

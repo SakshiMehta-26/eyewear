@@ -20,7 +20,7 @@ class TopSearchView extends StatelessWidget {
           LayoutBuilder(
             builder: (context, constraints) => GridView.count(
               childAspectRatio:
-                  MediaQuery.of(context).size.aspectRatio * 3 / 1.7,
+                  Get.width>400?MediaQuery.of(context).size.aspectRatio * 3 / 1.7:MediaQuery.of(context).size.aspectRatio * 3 / 2.3,
               shrinkWrap: true,
               crossAxisCount: 3,
               crossAxisSpacing: 12.5,

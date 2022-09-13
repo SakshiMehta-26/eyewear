@@ -11,7 +11,7 @@ class ProductController extends GetxController{
   var sliderIndex = 0.obs;
 
   List<Map> productList1 = [
-    {"image":Images.recommendedListImage5,"price":"₹ 3000","text":"Lane","list":recommendedImageList5,"selectedIndex":0.obs},
+    {"image":Images.recommendedListImage5,"price":"₹ 3000","text":"Blu","list":recommendedImageList5,"selectedIndex":0.obs},
     {"image":Images.recommendedListImage8,"price":"₹ 3000","text":"Skylar","list":recommendedImageList8,"selectedIndex":0.obs},
     {"image":Images.recommendedListImage9,"price":"₹ 3000","text":"Millie","list":recommendedImageList9,"selectedIndex":0.obs},
     {"image":Images.recommendedListImage4,"price":"₹ 3000","text":"Bryn","list":recommendedImageList4,"selectedIndex":0.obs},
@@ -24,6 +24,15 @@ class ProductController extends GetxController{
     {"image":Images.computerGlasses2,"price":"₹ 3000","text":"Brie","list":recommendedImageList2,"selectedIndex":0.obs},
     {"image":Images.recommendedListImage3,"price":"₹ 3000","text":"Cove","list":recommendedImageList3,"selectedIndex":0.obs},
     {"image":Images.recommendedListImage10,"price":"₹ 3000","text":"Mazie","list":recommendedImageList10,"selectedIndex":0.obs},
+  ];
+
+
+  List<Map> productList3 = [
+    {"image":Images.recommendedListImage5,"price":"₹ 3000","text":"Lane","list":recommendedImageList5,"selectedIndex":0.obs},
+    {"image":Images.recommendedListImage8,"price":"₹ 3000","text":"Skylar","list":recommendedImageList8,"selectedIndex":0.obs},
+    {"image":Images.recommendedListImage9,"price":"₹ 3000","text":"Millie","list":recommendedImageList9,"selectedIndex":0.obs},
+    {"image":Images.recommendedListImage4,"price":"₹ 3000","text":"Bryn","list":recommendedImageList4,"selectedIndex":0.obs},
+    {"image":Images.eyeGlassesPng,"price":"₹ 3000","text":"Jules","list":recommendedImageList1,"selectedIndex":0.obs},
   ];
   List<Map> colorOptionList = [
     {"image":Images.recommendedListImage5,"price":"₹ 3000","text":"Lane","list":recommendedImageList5,"selectedIndex":0.obs},
@@ -132,7 +141,7 @@ class ProductController extends GetxController{
   ];
 
   List<Map> ratingList = [
-    {"star":"5","value":"79%","percent":0.79},
+    {"star":"5","value":"79%","percent":0.70},
     {"star":"4","value":"15%","percent":0.15},
     {"star":"3","value":" 6%","percent":0.06},
     {"star":"2","value":" 0%","percent":0.0},

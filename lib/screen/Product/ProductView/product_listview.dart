@@ -141,7 +141,7 @@ class ProductListView extends StatelessWidget {
         banner2View(),
         commonListView(productController.productList2),
         banner3View(),
-        commonListView(productController.productList1),
+        commonListView(productController.productList3),
 
       ],
     );

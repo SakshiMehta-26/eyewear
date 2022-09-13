@@ -98,7 +98,7 @@ class ProfileScreen extends StatelessWidget {
                     onTap: profileList[index]["onTap"],
                     child: Row(
                       children: [
-                        SvgPicture.asset(profileList[index]["image"]),
+                        SvgPicture.asset(profileList[index]["image"],height: 25,width: 25,),
                         SizedBox(
                           width: 20,
                         ),

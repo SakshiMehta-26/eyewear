@@ -35,7 +35,10 @@ class ConversationScreen extends StatelessWidget {
                   child: Row(
                     crossAxisAlignment: CrossAxisAlignment.end,
                     children: [
-                      SvgPicture.asset(Images.contactUsConversationImage),
+                      Padding(
+                        padding: const EdgeInsets.only(bottom: 20.0),
+                        child: SvgPicture.asset(Images.contactUsConversationImage),
+                      ),
                       SizedBox(
                         width: 15,
                       ),

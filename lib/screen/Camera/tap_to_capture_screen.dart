@@ -147,7 +147,7 @@ class _TapToCaptureScreenState extends State<TapToCaptureScreen> {
                   ),
                 ),
                 SizedBox(
-                  height: 82,
+                  height: 50,
                 ),
               ],
             ),

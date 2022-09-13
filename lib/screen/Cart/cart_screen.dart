@@ -94,14 +94,15 @@ class CartScreen extends StatelessWidget {
                     child: Container(
                       height: 22,
                       width: 22,
+                      alignment: Alignment.center,
                       decoration: BoxDecoration(
                           color: appThemeColor,
                           borderRadius: BorderRadius.circular(6)),
-                      child: Icon(Icons.remove, color: white),
+                      child: Icon(Icons.remove, color: white,size: 20,),
                     ),
                   ),
                   SizedBox(
-                    width: 15,
+                    width: 20,
                   ),
                   Obx(
                     () => TextWidget.poppinsSemiBoldText(
@@ -110,7 +111,7 @@ class CartScreen extends StatelessWidget {
                         fontSize: 18),
                   ),
                   SizedBox(
-                    width: 15,
+                    width: 20,
                   ),
                   InkWell(
                     onTap: () {
@@ -119,10 +120,11 @@ class CartScreen extends StatelessWidget {
                     child: Container(
                       height: 22,
                       width: 22,
+                      alignment: Alignment.center,
                       decoration: BoxDecoration(
                           color: appThemeColor,
                           borderRadius: BorderRadius.circular(6)),
-                      child: Icon(Icons.add, color: white),
+                      child: Icon(Icons.add, color: white,size: 20,),
                     ),
                   ),
                 ],
